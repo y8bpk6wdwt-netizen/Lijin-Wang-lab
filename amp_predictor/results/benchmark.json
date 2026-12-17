@@ -1,0 +1,78 @@
+{
+  "source": {
+    "title": "Model files and data sets of AMPlify",
+    "doi": "10.5281/zenodo.7320306",
+    "license": "CC BY 4.0",
+    "record": "https://zenodo.org/records/7320306",
+    "citation": "Li C, Warren RL, Birol I. BMC Res Notes 16, 11 (2023). doi:10.1186/s13104-023-06279-1"
+  },
+  "audit": {
+    "input_rows": 8346,
+    "invalid_rows_removed": 0,
+    "conflicting_label_rows_removed": 0,
+    "exact_cross_split_sequences": 0,
+    "duplicate_rows_removed": 0,
+    "train_before_similarity_filter": 6676,
+    "train_rows_removed_by_3mer_jaccard": 652,
+    "jaccard_threshold": 0.65,
+    "train_rows": 6024,
+    "train_class_counts": {
+      "0": 3163,
+      "1": 2861
+    },
+    "test_rows": 1670,
+    "test_class_counts": {
+      "0": 835,
+      "1": 835
+    }
+  },
+  "metrics": {
+    "dummy_prior": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mcc": 0.0,
+      "auroc": 0.5,
+      "average_precision": 0.5,
+      "confusion_matrix": [
+        [
+          835,
+          0
+        ],
+        [
+          835,
+          0
+        ]
+      ]
+    },
+    "logistic_regression": {
+      "accuracy": 0.7568862275449102,
+      "balanced_accuracy": 0.7568862275449102,
+      "precision": 0.7671232876712328,
+      "recall": 0.7377245508982035,
+      "f1": 0.7521367521367521,
+      "mcc": 0.5141501546930035,
+      "auroc": 0.8247954390619957,
+      "average_precision": 0.8296603385376115,
+      "confusion_matrix": [
+        [
+          648,
+          187
+        ],
+        [
+          219,
+          616
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "Binary sequence annotation classification only; labels do not measure activity, potency, selectivity, safety, or therapeutic efficacy.",
+    "Source negative labels arise from keyword filtering and are not all experimental inactivity measurements.",
+    "3-mer Jaccard screening reduces close lexical overlap but cannot establish family-disjoint homology.",
+    "Single retrospective published test split; no tuning, independent prospective or experimental validation.",
+    "Do not use model for de novo design, potency enhancement, candidate ranking or clinical decisions."
+  ]
+}
