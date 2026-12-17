@@ -1,0 +1,8 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+research_workspace/
+amp_predictor/data/*.fa
+amp_predictor/data/*.fasta
