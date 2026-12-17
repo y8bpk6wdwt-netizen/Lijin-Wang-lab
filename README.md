@@ -12,6 +12,8 @@ A reproducible baseline using the publicly available AMPlify balanced dataset. T
 | Accuracy | 0.757 | 0.500 |
 | F1 | 0.752 | 0.000 |
 
+![Held-out benchmark: prior-only vs logistic regression across four metrics](amp_predictor/results/benchmark.svg)
+
 The archived run started with 8,346 labeled records; 652 training records were excluded by an approximate sequence-overlap screen, leaving 6,024 training and 1,670 held-out records. This screen does not guarantee homologous-family independence.
 
 [Project documentation](amp_predictor/README.md) · [Notebook](amp_predictor/notebooks/01_amp_annotation_baseline.ipynb) · [Aggregate results](amp_predictor/results/benchmark.json) · [Data provenance](amp_predictor/data/README.md)
